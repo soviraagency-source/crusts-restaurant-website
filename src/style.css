@@ -39,3 +39,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #d9b9
  .detail-content h2{font-size:30px}
  .detail-actions{padding-bottom:4px}
 }
+
+.food-placeholder,.detail-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:radial-gradient(ellipse at 50% 45%,#68202a 0%,#3a0d14 48%,#21080b 100%);color:#d9b970;font:italic 25px 'Playfair Display';letter-spacing:1px}
+.food-placeholder i,.detail-placeholder i{font:700 8px 'DM Sans';letter-spacing:3px;color:#e6d9ca}
+.detail-placeholder{position:relative;min-height:520px;font-size:32px}
