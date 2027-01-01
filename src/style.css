@@ -43,3 +43,9 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #d9b9
 .food-placeholder,.detail-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:radial-gradient(ellipse at 50% 45%,#68202a 0%,#3a0d14 48%,#21080b 100%);color:#d9b970;font:italic 25px 'Playfair Display';letter-spacing:1px}
 .food-placeholder i,.detail-placeholder i{font:700 8px 'DM Sans';letter-spacing:3px;color:#e6d9ca}
 .detail-placeholder{position:relative;min-height:520px;font-size:32px}
+
+/* Circular, clean product photography */
+.food-image{display:flex;align-items:center;justify-content:center;}
+.food-image img{position:relative;inset:auto;width:84%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center;border-radius:50%;z-index:1;background:#2a090d;box-shadow:0 12px 28px #0008;border:1px solid #d9b97055;}
+.food-image:after{z-index:0;pointer-events:none;}
+.food-card:hover .food-image img{transform:scale(1.035);}
