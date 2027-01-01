@@ -16,7 +16,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #d9b9
 .detail-modal{position:relative;width:min(860px,100%);max-height:min(760px,calc(100dvh - 44px));overflow:auto;background:#f0e7db;color:#2b1012;display:grid;grid-template-columns:.9fr 1.1fr;box-shadow:0 30px 100px #0009}
 .detail-close{position:absolute;right:14px;top:14px;z-index:3;width:40px;height:40px;border:1px solid #fff8;background:#f0e7db;color:#301014;display:grid;place-items:center;cursor:pointer}
 .detail-photo{min-height:100%;background:#4a0911}
-.detail-photo img{width:100%;height:100%;min-height:520px;object-fit:cover;display:block}
+.detail-photo img{width:100%;height:100%;min-height:520px;object-fit:contain;display:block;background:#4a0911}
 .detail-content{padding:38px 34px;overflow:auto}
 .detail-content h2{font:500 38px/1.1 'Playfair Display';margin:12px 0 5px}
 .detail-content>p{font-size:12px;line-height:1.7;color:#796761;margin:18px 0}
